@@ -34,23 +34,33 @@ def group_advantages(rewards, group_size, eps=1e-4):
     return ((r - mean) / (std + eps)).view(-1)
 
 
-def routing_masks(correct, mode, generator=None):
-    """correct: bool tensor [N]. Returns float masks (m_S, m_F) of shape [N]."""
+def routing_masks(correct, mode, generator=None, valid=None):
+    """correct: bool tensor [N]. Returns float masks (m_S, m_F) of shape [N].
+
+    valid (optional bool tensor [N]): samples that may be routed at all. Samples
+    with valid=False (e.g. unfinished generations) get 0 in both masks. In
+    "random" mode the correctness labels are shuffled among valid samples only,
+    so F receives exactly as many samples as under outcome routing.
+    """
     c = correct.float()
-    ones = torch.ones_like(c)
+    v = torch.ones_like(c) if valid is None else valid.float().to(c.device)
     if mode == "grpo":
-        return ones, ones
-    if mode == "outcome":
-        return c, 1.0 - c
-    if mode == "random":
-        perm = torch.randperm(len(c), generator=generator).to(c.device)
-        shuffled = c[perm]
-        return shuffled, 1.0 - shuffled
-    if mode == "psr":
-        return c, c
-    if mode == "nsr":
-        return 1.0 - c, 1.0 - c
-    raise ValueError(f"unknown mode {mode}; choose from {MODES}")
+        m_S, m_F = torch.ones_like(c), torch.ones_like(c)
+    elif mode == "outcome":
+        m_S, m_F = c, 1.0 - c
+    elif mode == "random":
+        idx = torch.nonzero(v > 0).flatten()
+        perm = idx[torch.randperm(len(idx), generator=generator).to(c.device)]
+        shuffled = c.clone()
+        shuffled[idx] = c[perm]
+        m_S, m_F = shuffled, 1.0 - shuffled
+    elif mode == "psr":
+        m_S, m_F = c, c
+    elif mode == "nsr":
+        m_S, m_F = 1.0 - c, 1.0 - c
+    else:
+        raise ValueError(f"unknown mode {mode}; choose from {MODES}")
+    return m_S * v, m_F * v
 
 
 def token_logprobs(model, input_ids, attention_mask, prompt_len):

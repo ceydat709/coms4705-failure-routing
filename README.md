@@ -17,6 +17,7 @@ success adapter. Ceyda Topcu and Jake Li.
 | `src/grpo.py` | GRPO loss, group advantages, and gradient routing (modes: grpo, outcome, random, psr, nsr) |
 | `scripts/train_grpo.py` | Trains the adapters with GRPO and routing; logs to `runs/<name>/` |
 | `scripts/eval_adapters.py` | Evaluates a trained run with each adapter switched on/off (the ablation) |
+| `scripts/eval_coherence.py` | Coherence check outside math: WikiText cross-entropy, TriviaQA, adapter output norms |
 | `scripts/plot_training.py` | Plots reward, format validity, and generation length over training |
 | `tests/` | Tests for the checker, metrics, adapters, GRPO loss and routing |
 | `kaggle_setup.ipynb` | Notebook that runs everything on Kaggle |
@@ -104,3 +105,14 @@ python scripts/plot_training.py runs/grpo_seed0 runs/outcome_seed0 --out figures
 Routing modes: `grpo` (both adapters get every update), `outcome` (wrong answers update
 only F, right answers only S), `random` (labels shuffled within the batch, the control),
 `psr`, `nsr`. On a T4 the script trains in float32; on A100/L4 it uses bfloat16.
+
+## Final-report runs
+
+```bash
+bash scripts/run_final.sh 2>&1 | tee -a logs/final.log   # inside tmux on the GPU machine
+```
+
+Trains outcome, shuffled, GRPO, NSR-only and PSR-only routing (1,024 tokens; unfinished
+samples are not routed), runs the adapter ablations, the coherence check
+(`scripts/eval_coherence.py`: WikiText cross-entropy, TriviaQA, adapter output norms),
+and the seed-swap test (`eval_adapters.py --swap_F_from`). Finished steps are skipped on restart.

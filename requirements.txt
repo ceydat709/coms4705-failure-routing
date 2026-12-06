@@ -1,6 +1,7 @@
 # Install vLLM separately (see README): it pins its own PyTorch version.
 torch
 transformers
+jinja2>=3.1
 datasets
 math-verify[antlr4_13_2]
 matplotlib

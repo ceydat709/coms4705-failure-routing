@@ -215,3 +215,17 @@ def test_stop_tokens_include_im_end():
             eos_token_id = 1
     assert eos_ids(tok, M) == [1, 2]
     assert stop_ids(tok) == [2]
+
+
+def test_unfinished_samples_are_not_routed():
+    correct = torch.tensor([True, False, True, False, False, True])
+    valid = torch.tensor([True, True, False, False, True, True])
+    for mode in ["grpo", "outcome", "random", "psr", "nsr"]:
+        g = torch.Generator().manual_seed(0)
+        m_S, m_F = routing_masks(correct, mode, generator=g, valid=valid)
+        assert torch.all(m_S[~valid] == 0) and torch.all(m_F[~valid] == 0), mode
+    # shuffled routing among valid samples keeps F's count equal to outcome routing's
+    oS, oF = routing_masks(correct, "outcome", valid=valid)
+    for seed in range(20):
+        rS, rF = routing_masks(correct, "random", generator=torch.Generator().manual_seed(seed), valid=valid)
+        assert rF.sum() == oF.sum() and rS.sum() == oS.sum()

@@ -23,7 +23,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 
 import torch  # noqa: E402
 
-from adapters import attach_adapters, load_adapter_state_dict, set_adapter_scales  # noqa: E402
+from adapters import adapter_modules, attach_adapters, load_adapter_state_dict, set_adapter_scales  # noqa: E402
 from checker import extract_answer, has_valid_format, is_correct, same_answer  # noqa: E402
 from data import load_math500, load_math_train_dev  # noqa: E402
 from metrics import confident_error_rate, format_validity, largest_wrong_cluster, mean_pass_at_k  # noqa: E402
@@ -35,6 +35,12 @@ CONFIGS = {
     "F_only": (0.0, 1.0),   # success adapter removed
     "base": (0.0, 0.0),
 }
+
+
+def load_F_only(model, state):
+    """Overwrite only the F adapters (used for the seed-swap test)."""
+    for i, m in enumerate(adapter_modules(model)):
+        m.F.load_state_dict({k[len(f"{i}.F."):]: v for k, v in state.items() if k.startswith(f"{i}.F.")})
 
 
 def latest_checkpoint(run_dir):
@@ -59,6 +65,9 @@ def main():
                    help="optional: also evaluate S plus F scaled by this factor")
     p.add_argument("--dtype", default="auto", choices=["auto", "float32", "bfloat16", "float16"])
     p.add_argument("--seed", type=int, default=0)
+    p.add_argument("--swap_F_from", default=None,
+                   help="seed-swap test: replace F with the F adapter from this other run directory")
+    p.add_argument("--tag", default="", help="suffix for the output file name")
     args = p.parse_args()
 
     cfg = json.load(open(os.path.join(args.run, "config.json")))
@@ -80,12 +89,17 @@ def main():
     model = AutoModelForCausalLM.from_pretrained(cfg["model"], dtype=dtype).to(device)
     attach_adapters(model, width=cfg["adapter_width"])
     load_adapter_state_dict(model, torch.load(ckpt, map_location="cpu"))
+    swap_ckpt = None
+    if args.swap_F_from:
+        swap_ckpt = latest_checkpoint(args.swap_F_from)
+        load_F_only(model, torch.load(swap_ckpt, map_location="cpu"))
+        print(f"Seed swap: S from {ckpt}, F from {swap_ckpt}")
 
     configs = {name: CONFIGS[name] for name in args.configs.split(",")}
     if args.scale_F is not None:
         configs[f"S+{args.scale_F}F"] = (1.0, args.scale_F)
 
-    results = {"run": args.run, "checkpoint": ckpt, "step": step, "split": args.split,
+    results = {"run": args.run, "checkpoint": ckpt, "F_checkpoint": swap_ckpt or ckpt, "step": step, "split": args.split,
                "n_problems": len(problems), "n_samples": args.n_samples, "configs": {}}
     for name, (sS, sF) in configs.items():
         t0 = time.time()
@@ -116,7 +130,8 @@ def main():
         print(f"{name:8s} pass@1 {r['pass@k'][1]:.3f}  pass@{n} {r['pass@k'][n]:.3f}  "
               f"valid {r['format_validity']:.3f}  ({r['minutes']} min)", flush=True)
 
-    out = os.path.join(args.run, f"eval_{args.split}_step{step}.json")
+    tag = args.tag or (f"_Ffrom-{os.path.basename(args.swap_F_from.rstrip('/'))}" if args.swap_F_from else "")
+    out = os.path.join(args.run, f"eval_{args.split}_step{step}{tag}.json")
     with open(out, "w") as f:
         json.dump(results, f, indent=2)
     print(f"Saved {out}")

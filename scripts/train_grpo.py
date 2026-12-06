@@ -123,6 +123,8 @@ def main():
     p.add_argument("--save_every", type=int, default=25)
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--no_grad_checkpointing", action="store_true")
+    p.add_argument("--route_unfinished", choices=["yes", "no"], default="yes",
+                   help="no: samples that hit the token limit update neither adapter (in every mode)")
     args = p.parse_args()
 
     random.seed(args.seed)
@@ -187,7 +189,8 @@ def main():
         valid = [has_valid_format(t) for t in texts]
         rewards = correct.float()
         adv = group_advantages(rewards, args.group_size)
-        m_S, m_F = routing_masks(correct, args.mode, generator=route_gen)
+        routable = finished.cpu() if args.route_unfinished == "no" else None
+        m_S, m_F = routing_masks(correct, args.mode, generator=route_gen, valid=routable)
         N = len(texts)
 
         # Micro-batches (half a group each) whose group got all-equal rewards have zero
@@ -233,6 +236,7 @@ def main():
             "reward": rewards.mean().item(),
             "format_validity": sum(valid) / N,
             "finished_rate": finished.float().mean().item(),
+            "frac_routed": ((m_S + m_F) > 0).float().mean().item(),
             "mean_gen_tokens": gen_lens.mean().item(),
             "frac_to_F": m_F.mean().item(),
             "frac_to_S": m_S.mean().item(),
