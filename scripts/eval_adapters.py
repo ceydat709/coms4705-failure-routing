@@ -7,13 +7,19 @@ format validity, using the same metrics as eval_baseline.py.
 Example:
     python scripts/eval_adapters.py --run runs/outcome_seed0 --split dev --limit 100 --n_samples 8
 
-Writes runs/<name>/eval_<split>_step<k>.json.
+Writes runs/<name>/eval_<split>_step<k>[tag].json with the summary metrics and,
+for every configuration, one record per problem (subject, level, answers,
+correctness). Full sample texts go to samples_<split>_step<k>[tag].jsonl.
+
+--split train evaluates on the first --limit training problems in the order the
+run itself saw them, i.e. problems it was trained on (the memorization test).
 """
 
 import argparse
 import glob
 import json
 import os
+import random
 import re
 import sys
 import time
@@ -25,7 +31,7 @@ import torch  # noqa: E402
 
 from adapters import adapter_modules, attach_adapters, load_adapter_state_dict, set_adapter_scales  # noqa: E402
 from checker import extract_answer, has_valid_format, is_correct, same_answer  # noqa: E402
-from data import load_math500, load_math_train_dev  # noqa: E402
+from data import load_math500, load_math_train_dev, training_order  # noqa: E402
 from metrics import confident_error_rate, format_validity, largest_wrong_cluster, mean_pass_at_k  # noqa: E402
 from train_grpo import build_prompt, pick_dtype, rollout  # noqa: E402
 
@@ -54,7 +60,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--run", required=True, help="runs/<name> directory from train_grpo.py")
     p.add_argument("--checkpoint", default=None, help="default: latest adapters_step*.pt")
-    p.add_argument("--split", choices=["dev", "math500"], default="dev")
+    p.add_argument("--split", choices=["dev", "math500", "train"], default="dev")
     p.add_argument("--limit", type=int, default=100)
     p.add_argument("--n_samples", type=int, default=8)
     p.add_argument("--batch_problems", type=int, default=4)
@@ -76,8 +82,18 @@ def main():
     max_new = args.max_new_tokens or cfg["max_new_tokens"]
     torch.manual_seed(args.seed)
 
-    _, dev = load_math_train_dev()
-    problems = (load_math500() if args.split == "math500" else dev)[: args.limit]
+    train, dev = load_math_train_dev()
+    if args.split == "math500":
+        problems = load_math500()
+    elif args.split == "train":
+        problems = training_order(train, cfg["max_level"], random.Random(cfg["seed"]),
+                                  cfg.get("n_train_problems"))
+        n_seen = cfg["steps"] * cfg["prompts_per_step"]
+        if args.limit > n_seen:
+            raise ValueError(f"only the first {n_seen} training problems were seen; use --limit <= {n_seen}")
+    else:
+        problems = dev
+    problems = problems[: args.limit]
 
     from transformers import AutoModelForCausalLM, AutoTokenizer
 
@@ -100,11 +116,14 @@ def main():
         configs[f"S+{args.scale_F}F"] = (1.0, args.scale_F)
 
     results = {"run": args.run, "checkpoint": ckpt, "F_checkpoint": swap_ckpt or ckpt, "step": step, "split": args.split,
-               "n_problems": len(problems), "n_samples": args.n_samples, "configs": {}}
+               "n_problems": len(problems), "n_samples": args.n_samples, "configs": {}, "problems": {}}
+    tag = args.tag or (f"_Ffrom-{os.path.basename(args.swap_F_from.rstrip('/'))}" if args.swap_F_from else "")
+    samples_path = os.path.join(args.run, f"samples_{args.split}_step{step}{tag}.jsonl")
+    samples_f = open(samples_path, "w")
     for name, (sS, sF) in configs.items():
         t0 = time.time()
         set_adapter_scales(model, sS, sF)
-        per_correct, per_valid, per_cluster = [], [], []
+        per_correct, per_valid, per_cluster, records = [], [], [], []
         for i in range(0, len(problems), args.batch_problems):
             chunk = problems[i: i + args.batch_problems]
             prompts = [build_prompt(tok, ex["problem"]) for ex in chunk]
@@ -116,6 +135,13 @@ def main():
                 per_correct.append(correct)
                 per_valid.append([has_valid_format(s) for s in samples])
                 per_cluster.append(largest_wrong_cluster(answers, correct, same_answer))
+                idx = i + j
+                records.append({"idx": idx, "subject": ex.get("subject"), "level": ex.get("level"),
+                                "gold": ex["answer"], "answers": answers, "correct": correct,
+                                "valid": per_valid[-1], "wrong_cluster": per_cluster[-1]})
+                samples_f.write(json.dumps({"config": name, "idx": idx, "problem": ex["problem"],
+                                            "gold": ex["answer"], "texts": samples}) + "\n")
+            samples_f.flush()
         n = args.n_samples
         ks = [k for k in (1, 2, 4, 8, 16) if k <= n]
         results["configs"][name] = {
@@ -126,15 +152,16 @@ def main():
             "format_validity": round(format_validity(per_valid), 4),
             "minutes": round((time.time() - t0) / 60, 1),
         }
+        results["problems"][name] = records
         r = results["configs"][name]
         print(f"{name:8s} pass@1 {r['pass@k'][1]:.3f}  pass@{n} {r['pass@k'][n]:.3f}  "
               f"valid {r['format_validity']:.3f}  ({r['minutes']} min)", flush=True)
 
-    tag = args.tag or (f"_Ffrom-{os.path.basename(args.swap_F_from.rstrip('/'))}" if args.swap_F_from else "")
+    samples_f.close()
     out = os.path.join(args.run, f"eval_{args.split}_step{step}{tag}.json")
     with open(out, "w") as f:
         json.dump(results, f, indent=2)
-    print(f"Saved {out}")
+    print(f"Saved {out} and {samples_path}")
 
 
 if __name__ == "__main__":

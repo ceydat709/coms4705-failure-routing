@@ -31,7 +31,7 @@ from adapters import (  # noqa: E402
     set_adapter_scales,
 )
 from checker import has_valid_format, is_correct  # noqa: E402
-from data import load_math_train_dev  # noqa: E402
+from data import load_math_train_dev, training_order  # noqa: E402
 from grpo import (  # noqa: E402
     MODES,
     completion_mask_from_generation,
@@ -138,15 +138,8 @@ def main():
 
     # ----- data -----
     train, _dev = load_math_train_dev()
-    def level_num(ex):
-        last = str(ex["level"]).split()[-1]  # "Level 3" -> 3; "Level ?" -> unknown
-        return int(last) if last.isdigit() else None
-
-    train = [ex for ex in train if level_num(ex) is not None and level_num(ex) <= args.max_level]
     rng = random.Random(args.seed)
-    rng.shuffle(train)
-    if args.n_train_problems:
-        train = train[: args.n_train_problems]
+    train = training_order(train, args.max_level, rng, args.n_train_problems)
     print(f"{len(train)} training problems")
 
     # ----- model -----

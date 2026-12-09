@@ -92,6 +92,26 @@ def load_math_train_dev(dev_size=DEV_SIZE, seed=SPLIT_SEED):
     return train, dev
 
 
+def level_num(ex):
+    """'Level 3' -> 3; 'Level ?' -> None."""
+    last = str(ex["level"]).split()[-1]
+    return int(last) if last.isdigit() else None
+
+
+def training_order(train, max_level, rng, n_train_problems=None):
+    """Training problems in the order train_grpo.py visits them.
+
+    Filters to levels <= max_level and shuffles with rng (random.Random(seed) for
+    a run's seed). With 50 steps of 8 problems, the first 400 problems of this
+    list are the ones trained on.
+    """
+    train = [ex for ex in train if level_num(ex) is not None and level_num(ex) <= max_level]
+    rng.shuffle(train)
+    if n_train_problems:
+        train = train[:n_train_problems]
+    return train
+
+
 def load_math500():
     """Load MATH500 for final evaluation."""
     from datasets import load_dataset
