@@ -1,0 +1,22 @@
+{
+  "model": "Qwen/Qwen2.5-Math-1.5B",
+  "mode": "random",
+  "name": "shuffled_lr1e5_s0",
+  "steps": 50,
+  "prompts_per_step": 8,
+  "group_size": 8,
+  "micro_batch": 4,
+  "max_new_tokens": 1024,
+  "temperature": 1.0,
+  "lr": 1e-05,
+  "beta": 0.001,
+  "clip_eps": 0.2,
+  "adapter_width": 256,
+  "max_level": 3,
+  "n_train_problems": null,
+  "dtype": "auto",
+  "save_every": 25,
+  "seed": 0,
+  "no_grad_checkpointing": false,
+  "route_unfinished": "no"
+}

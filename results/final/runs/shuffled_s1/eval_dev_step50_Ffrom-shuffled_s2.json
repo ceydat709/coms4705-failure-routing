@@ -1,0 +1,32 @@
+{
+  "run": "runs/shuffled_s1",
+  "checkpoint": "runs/shuffled_s1/adapters_step50.pt",
+  "F_checkpoint": "runs/shuffled_s2/adapters_step50.pt",
+  "step": 50,
+  "split": "dev",
+  "n_problems": 100,
+  "n_samples": 8,
+  "configs": {
+    "S+F": {
+      "scales": [
+        1.0,
+        1.0
+      ],
+      "pass@k": {
+        "1": 0.6887,
+        "2": 0.7861,
+        "4": 0.8496,
+        "8": 0.89
+      },
+      "confident_error_rate": {
+        "4": 0.02,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+      },
+      "format_validity": 0.87,
+      "minutes": 26.2
+    }
+  }
+}

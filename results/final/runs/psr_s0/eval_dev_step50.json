@@ -1,0 +1,32 @@
+{
+  "run": "runs/psr_s0",
+  "checkpoint": "runs/psr_s0/adapters_step50.pt",
+  "F_checkpoint": "runs/psr_s0/adapters_step50.pt",
+  "step": 50,
+  "split": "dev",
+  "n_problems": 100,
+  "n_samples": 8,
+  "configs": {
+    "S+F": {
+      "scales": [
+        1.0,
+        1.0
+      ],
+      "pass@k": {
+        "1": 0.705,
+        "2": 0.7961,
+        "4": 0.8604,
+        "8": 0.91
+      },
+      "confident_error_rate": {
+        "4": 0.01,
+        "5": 0.01,
+        "6": 0.01,
+        "7": 0.0,
+        "8": 0.0
+      },
+      "format_validity": 0.8712,
+      "minutes": 25.9
+    }
+  }
+}

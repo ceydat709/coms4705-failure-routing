@@ -1,0 +1,74 @@
+{
+  "run": "runs/shuffled_s0",
+  "checkpoint": "runs/shuffled_s0/adapters_step50.pt",
+  "F_checkpoint": "runs/shuffled_s0/adapters_step50.pt",
+  "step": 50,
+  "split": "dev",
+  "n_problems": 100,
+  "n_samples": 8,
+  "configs": {
+    "S+F": {
+      "scales": [
+        1.0,
+        1.0
+      ],
+      "pass@k": {
+        "1": 0.6925,
+        "2": 0.7764,
+        "4": 0.8246,
+        "8": 0.85
+      },
+      "confident_error_rate": {
+        "4": 0.01,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+      },
+      "format_validity": 0.8762,
+      "minutes": 26.1
+    },
+    "S_only": {
+      "scales": [
+        1.0,
+        0.0
+      ],
+      "pass@k": {
+        "1": 0.6787,
+        "2": 0.7793,
+        "4": 0.8471,
+        "8": 0.9
+      },
+      "confident_error_rate": {
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+      },
+      "format_validity": 0.8662,
+      "minutes": 25.9
+    },
+    "F_only": {
+      "scales": [
+        0.0,
+        1.0
+      ],
+      "pass@k": {
+        "1": 0.68,
+        "2": 0.7807,
+        "4": 0.8511,
+        "8": 0.91
+      },
+      "confident_error_rate": {
+        "4": 0.01,
+        "5": 0.01,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+      },
+      "format_validity": 0.855,
+      "minutes": 26.3
+    }
+  }
+}

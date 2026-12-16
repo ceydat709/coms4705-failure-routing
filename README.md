@@ -19,7 +19,11 @@ success adapter. Ceyda Topcu and Jake Li.
 | `scripts/eval_adapters.py` | Evaluates a trained run with each adapter switched on/off (the ablation) |
 | `scripts/eval_coherence.py` | Coherence check outside math: WikiText cross-entropy, TriviaQA, adapter output norms |
 | `scripts/plot_training.py` | Plots reward, format validity, and generation length over training |
-| `tests/` | Tests for the checker, metrics, adapters, GRPO loss and routing |
+| `scripts/run_final.sh`, `run_followup.sh`, `run_extra.sh` | The queues that produced every final-report run (see below) |
+| `scripts/analyze_results.py` | Recomputes every number in the report from `results/final/` |
+| `scripts/make_figures.py` | Recreates the report's figures from `results/final/` |
+| `results/final/` | Saved results of every final run (see "Results" below) |
+| `tests/` | 22 tests for the checker, metrics, adapters, GRPO loss, routing, and an end-to-end train-and-evaluate run |
 | `kaggle_setup.ipynb` | Notebook that runs everything on Kaggle |
 
 Code we did not write: `math-verify` (answer checking), `vllm` (fast sampling),
@@ -116,3 +120,33 @@ Trains outcome, shuffled, GRPO, NSR-only and PSR-only routing (1,024 tokens; unf
 samples are not routed), runs the adapter ablations, the coherence check
 (`scripts/eval_coherence.py`: WikiText cross-entropy, TriviaQA, adapter output norms),
 and the seed-swap test (`eval_adapters.py --swap_F_from`). Finished steps are skipped on restart.
+
+Follow-up runs (`scripts/run_followup.sh`): NSR-only with unfinished samples penalized,
+per-problem re-evaluation, and the memorization check (`eval_adapters.py --split train`).
+Extra runs (`scripts/run_extra.sh`): the outcome and shuffled adapters on MATH500, and
+outcome and shuffled routing at learning rate 1e-5.
+
+## Results
+
+`results/final/runs/<run>/` holds, for each final run:
+
+| File | Contents |
+|---|---|
+| `config.json` | The run's settings |
+| `log.jsonl` | One line per training step: reward, format validity, length, share routed to each adapter |
+| `eval_dev_step50*.json` | Summary metrics (pass@k, confident-error rate, format validity) per adapter configuration; `_pp` files also hold per-problem answers |
+| `eval_train_step50_pp.json`, `eval_math500_step50_pp.json` | The same on trained-on problems (memorization check) and on MATH500 |
+| `eval_dev_step50_Ffrom-<run>.json` | Seed swap: this run's S with another run's F |
+| `coherence_step50.json` | WikiText cross-entropy, TriviaQA accuracy, adapter output norms |
+
+Run names: `outcome_s{0,1,2}` and `shuffled_s{0,1,2}` (learning rate 1e-4), `grpo_s0`, `psr_s0`,
+`nsr_s0`, `nsr_pen_s0` and `outcome_pen_s0` (unfinished samples counted as failures), and
+`outcome_lr1e5_s0`, `shuffled_lr1e5_s0`, `nsr_lr1e5_s0` (learning rate 1e-5).
+Model checkpoints and full sampled solutions are not included (about 200 MB).
+
+To reproduce the report's numbers and figures:
+```bash
+python scripts/analyze_results.py results/final
+python scripts/make_figures.py results/final figures_out
+```
+Bootstrap intervals can differ in the last digit from the report because of resampling.

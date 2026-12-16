@@ -1,0 +1,7459 @@
+{
+  "run": "runs/outcome_s1",
+  "checkpoint": "runs/outcome_s1/adapters_step50.pt",
+  "F_checkpoint": "runs/outcome_s1/adapters_step50.pt",
+  "step": 50,
+  "split": "train",
+  "n_problems": 100,
+  "n_samples": 8,
+  "configs": {
+    "S+F": {
+      "scales": [
+        1.0,
+        1.0
+      ],
+      "pass@k": {
+        "1": 0.8263,
+        "2": 0.8871,
+        "4": 0.9229,
+        "8": 0.95
+      },
+      "confident_error_rate": {
+        "4": 0.05,
+        "5": 0.04,
+        "6": 0.04,
+        "7": 0.02,
+        "8": 0.0
+      },
+      "format_validity": 0.9525,
+      "minutes": 23.9
+    },
+    "S_only": {
+      "scales": [
+        1.0,
+        0.0
+      ],
+      "pass@k": {
+        "1": 0.825,
+        "2": 0.8889,
+        "4": 0.9137,
+        "8": 0.92
+      },
+      "confident_error_rate": {
+        "4": 0.02,
+        "5": 0.02,
+        "6": 0.02,
+        "7": 0.01,
+        "8": 0.0
+      },
+      "format_validity": 0.9663,
+      "minutes": 22.8
+    }
+  },
+  "problems": {
+    "S+F": [
+      {
+        "idx": 0,
+        "subject": "Number Theory",
+        "level": "Level 2",
+        "gold": "5",
+        "answers": [
+          "5",
+          "5",
+          "5",
+          "5",
+          "5",
+          "5",
+          "5",
+          "5"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 1,
+        "subject": "Counting & Probability",
+        "level": "Level 3",
+        "gold": "20",
+        "answers": [
+          null,
+          "20",
+          null,
+          "20",
+          null,
+          "10",
+          "20",
+          "20"
+        ],
+        "correct": [
+          false,
+          true,
+          false,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "valid": [
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 2,
+        "subject": "Counting & Probability",
+        "level": "Level 3",
+        "gold": "6300",
+        "answers": [
+          "6300",
+          "6300",
+          "6300",
+          "6300",
+          "6300",
+          "6300",
+          "6300",
+          "6300"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 3,
+        "subject": "Intermediate Algebra",
+        "level": "Level 2",
+        "gold": "2",
+        "answers": [
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 4,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "-3",
+        "answers": [
+          "-3",
+          "-3",
+          "-3",
+          "-3",
+          "-3",
+          "-3",
+          "-3",
+          "-3"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 5,
+        "subject": "Counting & Probability",
+        "level": "Level 2",
+        "gold": "60",
+        "answers": [
+          "60",
+          "60",
+          "60",
+          "60",
+          "60",
+          "60",
+          "60",
+          "60"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 6,
+        "subject": "Precalculus",
+        "level": "Level 3",
+        "gold": "49",
+        "answers": [
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 7,
+        "subject": "Algebra",
+        "level": "Level 2",
+        "gold": "14",
+        "answers": [
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 8,
+        "subject": "Geometry",
+        "level": "Level 3",
+        "gold": "10^\\circ",
+        "answers": [
+          "100^\\circ",
+          "160^\\circ",
+          "95^\\circ",
+          "160^\\circ",
+          "100^\\circ",
+          null,
+          "40^\\circ",
+          "130^\\circ"
+        ],
+        "correct": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "wrong_cluster": 2
+      },
+      {
+        "idx": 9,
+        "subject": "Number Theory",
+        "level": "Level 3",
+        "gold": "1242_6",
+        "answers": [
+          "1242_6",
+          "1242_6",
+          "1242_6",
+          "1242_6",
+          "1242_6",
+          "1252_6",
+          "1242_6",
+          "1242_6"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 10,
+        "subject": "Number Theory",
+        "level": "Level 3",
+        "gold": "6",
+        "answers": [
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 11,
+        "subject": "Intermediate Algebra",
+        "level": "Level 3",
+        "gold": "52",
+        "answers": [
+          "16",
+          "10",
+          "76",
+          "52",
+          "4",
+          "30",
+          "76",
+          "52"
+        ],
+        "correct": [
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 2
+      },
+      {
+        "idx": 12,
+        "subject": "Prealgebra",
+        "level": "Level 3",
+        "gold": "2",
+        "answers": [
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "1",
+          "2"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 13,
+        "subject": "Number Theory",
+        "level": "Level 2",
+        "gold": "169",
+        "answers": [
+          "169",
+          "169",
+          "169",
+          "169",
+          "169",
+          "169",
+          "169",
+          "169"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 14,
+        "subject": "Intermediate Algebra",
+        "level": "Level 3",
+        "gold": "6",
+        "answers": [
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 15,
+        "subject": "Precalculus",
+        "level": "Level 1",
+        "gold": "255",
+        "answers": [
+          "255",
+          "255",
+          "255",
+          "255",
+          "255",
+          "255",
+          "255",
+          "255"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 16,
+        "subject": "Intermediate Algebra",
+        "level": "Level 2",
+        "gold": "50",
+        "answers": [
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 17,
+        "subject": "Counting & Probability",
+        "level": "Level 3",
+        "gold": "\\frac{4}{9}",
+        "answers": [
+          "\\frac{2}{3}",
+          "\\frac{5}{9}",
+          "\\frac{4}{9}",
+          "\\frac{2}{3}",
+          "\\frac{5}{9}",
+          "\\frac{5}{9}",
+          "0",
+          "\\frac{1}{3}"
+        ],
+        "correct": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 3
+      },
+      {
+        "idx": 18,
+        "subject": "Counting & Probability",
+        "level": "Level 3",
+        "gold": "\\frac{1}{3}",
+        "answers": [
+          "\\frac{1}{4}",
+          "\\frac{1}{3}",
+          "\\frac{1}{4}",
+          "\\frac{1}{3}",
+          "\\frac{1}{4}",
+          "\\frac{1}{3}",
+          "\\frac{1}{4}",
+          "\\frac{1}{3}"
+        ],
+        "correct": [
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 4
+      },
+      {
+        "idx": 19,
+        "subject": "Prealgebra",
+        "level": "Level 3",
+        "gold": "8\\%",
+        "answers": [
+          "8",
+          "8\\%",
+          "8",
+          "8",
+          "8",
+          "8\\%",
+          "8",
+          "8\\%"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 20,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "2",
+        "answers": [
+          "2",
+          "2.0",
+          "2.0",
+          "2",
+          "2.0",
+          "2",
+          "2.0",
+          "2.0"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 21,
+        "subject": "Intermediate Algebra",
+        "level": "Level 3",
+        "gold": "049",
+        "answers": [
+          "049",
+          "049",
+          "049",
+          "049",
+          "049",
+          "049",
+          "049",
+          "049"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 22,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "3x^3-5x^2+8x-35",
+        "answers": [
+          "3x^3 - 5x^2 + 8x - 35",
+          "3x^3 - 5x^2 + 8x - 35",
+          "3x^3 - 5x^2 + 8x - 35",
+          "3x^3 - 5x^2 + 8x - 35",
+          "3x^3 - 5x^2 + 8x - 35",
+          "3x^3 - 5x^2 + 8x - 35",
+          "3x^3 - 5x^2 + 8x - 35",
+          "3x^3 - 5x^2 + 8x - 35"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 23,
+        "subject": "Algebra",
+        "level": "Level 1",
+        "gold": "34",
+        "answers": [
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 24,
+        "subject": "Precalculus",
+        "level": "Level 1",
+        "gold": "0",
+        "answers": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 25,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "13",
+        "answers": [
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 26,
+        "subject": "Prealgebra",
+        "level": "Level 2",
+        "gold": "8",
+        "answers": [
+          "8",
+          "8",
+          "8",
+          "8",
+          "8",
+          "8",
+          "8",
+          "8"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 27,
+        "subject": "Precalculus",
+        "level": "Level 1",
+        "gold": "\\frac{\\pi}{4}",
+        "answers": [
+          "\\frac{\\pi}{4}",
+          "\\frac{\\pi}{4}",
+          "\\frac{\\pi}{4}",
+          "\\frac{\\pi}{4}",
+          "\\frac{\\pi}{4}",
+          "48",
+          "\\frac{\\pi}{4}",
+          "\\frac{\\pi}{4}"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 28,
+        "subject": "Algebra",
+        "level": "Level 2",
+        "gold": "-7",
+        "answers": [
+          "22",
+          "18",
+          null,
+          "4",
+          "7",
+          "11",
+          null,
+          null
+        ],
+        "correct": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 29,
+        "subject": "Prealgebra",
+        "level": "Level 1",
+        "gold": "91",
+        "answers": [
+          "91",
+          "91.0",
+          "91.0",
+          "91.0",
+          "91.0",
+          "91.0",
+          "91",
+          "91.0"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 30,
+        "subject": "Number Theory",
+        "level": "Level 2",
+        "gold": "\\dfrac{2469}{20,\\!000}",
+        "answers": [
+          "\\frac{2469}{20000}",
+          "\\frac{2469}{20000}",
+          "\\frac{2469}{20000}",
+          "\\frac{4929}{20000}",
+          "\\frac{2469}{20000}",
+          "\\frac{2469}{20000}",
+          "\\frac{2469}{20000}",
+          "\\frac{2469}{20000}"
+        ],
+        "correct": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 7
+      },
+      {
+        "idx": 31,
+        "subject": "Prealgebra",
+        "level": "Level 2",
+        "gold": "\\$50",
+        "answers": [
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 32,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "\\frac{73}{99}",
+        "answers": [
+          "\\frac{73}{99}",
+          "\\frac{73}{99}",
+          "\\frac{73}{99}",
+          "\\frac{73}{99}",
+          "\\frac{73}{99}",
+          "\\frac{73}{99}",
+          "\\frac{73}{99}",
+          "\\frac{73}{99}"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 33,
+        "subject": "Precalculus",
+        "level": "Level 2",
+        "gold": "2 \\pi",
+        "answers": [
+          "2\\pi",
+          "2\\pi",
+          "2\\pi",
+          "2\\pi",
+          "2\\pi",
+          "2\\pi",
+          "2\\pi",
+          "2\\pi"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 34,
+        "subject": "Geometry",
+        "level": "Level 2",
+        "gold": "7.8",
+        "answers": [
+          "7.8",
+          "21.7",
+          "21.7",
+          "7.8",
+          "7.8",
+          "21.7",
+          "7.8",
+          "13.0"
+        ],
+        "correct": [
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 3
+      },
+      {
+        "idx": 35,
+        "subject": "Algebra",
+        "level": "Level 2",
+        "gold": "-8",
+        "answers": [
+          "-8",
+          "-8",
+          "-8",
+          "-8",
+          "-8",
+          "-8",
+          "-8",
+          "-8"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 36,
+        "subject": "Prealgebra",
+        "level": "Level 1",
+        "gold": "15",
+        "answers": [
+          "15",
+          "15",
+          "60",
+          "6",
+          "15",
+          "15",
+          "15",
+          "15"
+        ],
+        "correct": [
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 37,
+        "subject": "Counting & Probability",
+        "level": "Level 3",
+        "gold": "1",
+        "answers": [
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          null,
+          "1",
+          "1"
+        ],
+        "correct": [
+          true,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "wrong_cluster": 2
+      },
+      {
+        "idx": 38,
+        "subject": "Prealgebra",
+        "level": "Level 3",
+        "gold": "0",
+        "answers": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 39,
+        "subject": "Geometry",
+        "level": "Level 2",
+        "gold": "\\frac{1}{9}",
+        "answers": [
+          "1",
+          null,
+          "1",
+          "\\frac{1}{4}",
+          "\\frac{1}{9}",
+          "\\frac{1}{9}",
+          "1",
+          "\\frac{1}{9}"
+        ],
+        "correct": [
+          false,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true
+        ],
+        "valid": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 3
+      },
+      {
+        "idx": 40,
+        "subject": "Number Theory",
+        "level": "Level 2",
+        "gold": "289",
+        "answers": [
+          "289",
+          "289",
+          "289",
+          "289",
+          "289",
+          "289",
+          "289",
+          "289"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 41,
+        "subject": "Prealgebra",
+        "level": "Level 3",
+        "gold": "30",
+        "answers": [
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 42,
+        "subject": "Prealgebra",
+        "level": "Level 1",
+        "gold": "9",
+        "answers": [
+          "19",
+          "9",
+          "19",
+          "9",
+          "9",
+          "9",
+          "19",
+          "9"
+        ],
+        "correct": [
+          false,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 3
+      },
+      {
+        "idx": 43,
+        "subject": "Geometry",
+        "level": "Level 3",
+        "gold": "\\frac{27}{4}",
+        "answers": [
+          "\\frac{5}{2}",
+          "\\frac{25}{4}",
+          null,
+          "\\frac{25}{4}",
+          null,
+          "\\frac{25}{4}",
+          "\\frac{25}{2}",
+          null
+        ],
+        "correct": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          true,
+          false
+        ],
+        "wrong_cluster": 3
+      },
+      {
+        "idx": 44,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "0",
+        "answers": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "\\frac{1}{3}",
+          "0",
+          "0"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 45,
+        "subject": "Algebra",
+        "level": "Level 2",
+        "gold": "-\\frac{1}{7}",
+        "answers": [
+          "-\\frac{1}{7}",
+          "-\\frac{1}{7}",
+          "-\\frac{1}{7}",
+          "-\\frac{1}{7}",
+          "-\\frac{1}{7}",
+          "-\\frac{1}{7}",
+          "-\\frac{1}{7}",
+          "-\\frac{1}{7}"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 46,
+        "subject": "Prealgebra",
+        "level": "Level 2",
+        "gold": "4",
+        "answers": [
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "\\frac{13}{4}",
+          "4"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 47,
+        "subject": "Prealgebra",
+        "level": "Level 2",
+        "gold": "700",
+        "answers": [
+          "700",
+          "700",
+          "700",
+          "700",
+          "700",
+          "700",
+          "700",
+          "700"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 48,
+        "subject": "Precalculus",
+        "level": "Level 3",
+        "gold": "3",
+        "answers": [
+          "3",
+          "\\sqrt{10}",
+          "\\sqrt{10}",
+          "\\sqrt{10}",
+          "\\sqrt{10}",
+          "\\sqrt{10}",
+          "\\sqrt{10}",
+          "\\sqrt{10}"
+        ],
+        "correct": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 7
+      },
+      {
+        "idx": 49,
+        "subject": "Number Theory",
+        "level": "Level 3",
+        "gold": "522",
+        "answers": [
+          "522",
+          "522",
+          "522",
+          "518",
+          "540",
+          "522",
+          null,
+          "522"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 50,
+        "subject": "Intermediate Algebra",
+        "level": "Level 3",
+        "gold": "4 \\sqrt{15}",
+        "answers": [
+          "4\\sqrt{15}",
+          "4\\sqrt{15}",
+          "4\\sqrt{15}",
+          "4\\sqrt{15}",
+          "4\\sqrt{15}",
+          "4\\sqrt{15}",
+          "4\\sqrt{15}",
+          "6"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 51,
+        "subject": "Counting & Probability",
+        "level": "Level 2",
+        "gold": "56",
+        "answers": [
+          "56",
+          "56",
+          "56",
+          "56",
+          "56",
+          "56",
+          "56",
+          "56"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 52,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "4",
+        "answers": [
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 53,
+        "subject": "Algebra",
+        "level": "Level 1",
+        "gold": "3",
+        "answers": [
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 54,
+        "subject": "Algebra",
+        "level": "Level 2",
+        "gold": "29",
+        "answers": [
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 55,
+        "subject": "Prealgebra",
+        "level": "Level 2",
+        "gold": "84\\%",
+        "answers": [
+          "84",
+          "84\\%",
+          "84",
+          "84",
+          "84",
+          "84",
+          "84",
+          "84\\%"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 56,
+        "subject": "Intermediate Algebra",
+        "level": "Level 2",
+        "gold": "69",
+        "answers": [
+          "69",
+          "69",
+          null,
+          "69",
+          "69",
+          null,
+          "69",
+          "69"
+        ],
+        "correct": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 57,
+        "subject": "Geometry",
+        "level": "Level 2",
+        "gold": "15",
+        "answers": [
+          "30",
+          "15",
+          "30",
+          "150",
+          "30",
+          "30",
+          "30",
+          "30"
+        ],
+        "correct": [
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 6
+      },
+      {
+        "idx": 58,
+        "subject": "Counting & Probability",
+        "level": "Level 3",
+        "gold": "210",
+        "answers": [
+          "210",
+          "210",
+          "210",
+          "210",
+          "210",
+          "210",
+          "210",
+          "210"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 59,
+        "subject": "Precalculus",
+        "level": "Level 2",
+        "gold": "\\frac{7 \\sqrt{19}}{19}",
+        "answers": [
+          "\\frac{7\\sqrt{19}}{19}",
+          "\\frac{7\\sqrt{19}}{19}",
+          "\\frac{7\\sqrt{19}}{19}",
+          "\\frac{7\\sqrt{19}}{19}",
+          "\\frac{7\\sqrt{19}}{19}",
+          "\\frac{7\\sqrt{19}}{19}",
+          "\\frac{7\\sqrt{19}}{19}",
+          "\\frac{7\\sqrt{19}}{19}"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 60,
+        "subject": "Intermediate Algebra",
+        "level": "Level 2",
+        "gold": "\\text{(P)}",
+        "answers": [
+          null,
+          "P",
+          "P",
+          "P",
+          "P",
+          "P",
+          "P",
+          "P"
+        ],
+        "correct": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 61,
+        "subject": "Algebra",
+        "level": "Level 2",
+        "gold": "715",
+        "answers": [
+          "715",
+          "715",
+          "715",
+          "715",
+          "715",
+          "715",
+          "715",
+          "715"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 62,
+        "subject": "Algebra",
+        "level": "Level 1",
+        "gold": "20\\text{ miles}",
+        "answers": [
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 63,
+        "subject": "Geometry",
+        "level": "Level 2",
+        "gold": "117",
+        "answers": [
+          "\\frac{270}{13}",
+          null,
+          "\\frac{351}{16}",
+          "117",
+          "27",
+          "117",
+          "117",
+          "117"
+        ],
+        "correct": [
+          false,
+          false,
+          false,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 64,
+        "subject": "Number Theory",
+        "level": "Level 2",
+        "gold": "7",
+        "answers": [
+          "7",
+          "7",
+          "7",
+          "8",
+          "7",
+          "7",
+          "7",
+          "7"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 65,
+        "subject": "Algebra",
+        "level": "Level 2",
+        "gold": "-2",
+        "answers": [
+          "-2",
+          "-2",
+          "-2",
+          "-2",
+          "-2",
+          "-2",
+          "-2",
+          "-2"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 66,
+        "subject": "Intermediate Algebra",
+        "level": "Level 2",
+        "gold": "0,1",
+        "answers": [
+          "0, 1",
+          "0, 1",
+          "0, 1",
+          "0, 1",
+          "0, 1",
+          "0, 1",
+          "0, 1",
+          "0, 1"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 67,
+        "subject": "Precalculus",
+        "level": "Level 1",
+        "gold": "\\frac{\\sqrt{6} - \\sqrt{2}}{4}",
+        "answers": [
+          "\\frac{\\sqrt{6} - \\sqrt{2}}{4}",
+          "\\frac{\\sqrt{6} - \\sqrt{2}}{4}",
+          "\\frac{\\sqrt{6} - \\sqrt{2}}{4}",
+          "\\frac{\\sqrt{6} - \\sqrt{2}}{4}",
+          "\\frac{\\sqrt{6} - \\sqrt{2}}{4}",
+          "\\frac{\\sqrt{6} - \\sqrt{2}}{4}",
+          "\\frac{\\sqrt{6} - \\sqrt{2}}{4}",
+          "\\frac{\\sqrt{6} - \\sqrt{2}}{4}"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 68,
+        "subject": "Intermediate Algebra",
+        "level": "Level 3",
+        "gold": "(-5,-2] \\cup (-1,3]",
+        "answers": [
+          null,
+          null,
+          null,
+          null,
+          "(-5, -2] \\cup (-1, 3]",
+          "[-5, -2] \\cup (-1, 3]",
+          "(-5, -2] \\cup (-1, 3]",
+          null
+        ],
+        "correct": [
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          true,
+          false
+        ],
+        "valid": [
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 69,
+        "subject": "Geometry",
+        "level": "Level 2",
+        "gold": "14\\pi",
+        "answers": [
+          "14\\pi",
+          "14\\pi",
+          "14\\pi",
+          "14\\pi",
+          "14\\pi",
+          "14\\pi",
+          "14\\pi",
+          "14\\pi"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 70,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "-29x^5(7x^6-2)",
+        "answers": [
+          "29x^5(2 - 7x^6)",
+          "29x^5(2 - 7x^6)",
+          "29x^5(2 - 7x^6)",
+          "29x^5(2 - 7x^6)",
+          "29x^5(2 - 7x^6)",
+          "29x^5(2 - 7x^6)",
+          "29x^5(2 - 7x^6)",
+          "29x^5(2 - 7x^6)"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 71,
+        "subject": "Intermediate Algebra",
+        "level": "Level 2",
+        "gold": "[-6,\\infty)",
+        "answers": [
+          "[-6, \\infty)",
+          "[-6, \\infty)",
+          "[-6, \\infty)",
+          "[-6, \\infty)",
+          "[-6, \\infty)",
+          "[-6, \\infty)",
+          "[-6, \\infty)",
+          "[-6, \\infty)"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 72,
+        "subject": "Intermediate Algebra",
+        "level": "Level 2",
+        "gold": "\\text{even}",
+        "answers": [
+          "\\text{even}",
+          "\\text{even}",
+          "\\text{even}",
+          "\\text{even}",
+          "\\text{even}",
+          "\\text{even}",
+          "\\text{even}",
+          "\\text{even}"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 73,
+        "subject": "Intermediate Algebra",
+        "level": "Level 3",
+        "gold": "791",
+        "answers": [
+          "497",
+          null,
+          null,
+          null,
+          "521",
+          "509",
+          null,
+          null
+        ],
+        "correct": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "valid": [
+          true,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 74,
+        "subject": "Intermediate Algebra",
+        "level": "Level 2",
+        "gold": "1",
+        "answers": [
+          "1",
+          null,
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          null
+        ],
+        "correct": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "valid": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 75,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "(2,-3)",
+        "answers": [
+          "(2, -3)",
+          "(2, -3)",
+          "(2, -3)",
+          "(2, -3)",
+          "(2, -3)",
+          "(2, -3)",
+          "(2, -3)",
+          "(2, -3)"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 76,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "70",
+        "answers": [
+          "70",
+          "70",
+          "70",
+          "70",
+          "70",
+          "70",
+          "70",
+          "70"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 77,
+        "subject": "Intermediate Algebra",
+        "level": "Level 3",
+        "gold": "4 \\sqrt{5}",
+        "answers": [
+          "4\\sqrt{5}",
+          "4\\sqrt{5}",
+          "4\\sqrt{5}",
+          "4\\sqrt{5}",
+          "4\\sqrt{5}",
+          "4\\sqrt{5}",
+          "4\\sqrt{5}",
+          "4\\sqrt{5}"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 78,
+        "subject": "Algebra",
+        "level": "Level 1",
+        "gold": "9025",
+        "answers": [
+          "9025",
+          "9025",
+          "9025",
+          "9025",
+          "9025",
+          "9025",
+          "9025",
+          "9025"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 79,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "343",
+        "answers": [
+          "343",
+          "343",
+          "343",
+          "343",
+          "342",
+          "343",
+          "343",
+          "343"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 80,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "5",
+        "answers": [
+          "5",
+          "5",
+          "5",
+          "5",
+          "5",
+          "5",
+          "5",
+          "5"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 81,
+        "subject": "Precalculus",
+        "level": "Level 1",
+        "gold": "2 \\pi",
+        "answers": [
+          "2\\pi",
+          "2\\pi",
+          "2\\pi",
+          "2\\pi",
+          "2\\pi",
+          "2\\pi",
+          "2\\pi",
+          "2\\pi"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 82,
+        "subject": "Precalculus",
+        "level": "Level 2",
+        "gold": "(4 \\sqrt{2}, 4 \\sqrt{2}, \\sqrt{3})",
+        "answers": [
+          "(4\\sqrt{2}, 4\\sqrt{2}, \\sqrt{3})",
+          "(4\\sqrt{2}, 4\\sqrt{2}, \\sqrt{3})",
+          "(5.66, 5.66, 1.73)",
+          "\\left(4\\sqrt{2}, 4\\sqrt{2}, \\sqrt{3}\\right)",
+          "\\left(4\\sqrt{2}, 4\\sqrt{2}, \\sqrt{3}\\right)",
+          "\\left( 4\\sqrt{2}, 4\\sqrt{2}, \\sqrt{3} \\right)",
+          "\\left(4\\sqrt{2}, 4\\sqrt{2}, \\sqrt{3}\\right)",
+          "(5.66, 5.66, 1.73)"
+        ],
+        "correct": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 2
+      },
+      {
+        "idx": 83,
+        "subject": "Geometry",
+        "level": "Level 2",
+        "gold": "50^\\circ",
+        "answers": [
+          "50",
+          "50",
+          "75",
+          "75",
+          "75",
+          "75",
+          "75",
+          "75"
+        ],
+        "correct": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 6
+      },
+      {
+        "idx": 84,
+        "subject": "Geometry",
+        "level": "Level 2",
+        "gold": "9",
+        "answers": [
+          null,
+          null,
+          "9",
+          null,
+          null,
+          "9",
+          null,
+          "9"
+        ],
+        "correct": [
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true
+        ],
+        "valid": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          true,
+          false,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 85,
+        "subject": "Number Theory",
+        "level": "Level 2",
+        "gold": "125",
+        "answers": [
+          "125",
+          "125",
+          "125",
+          "125",
+          "125",
+          "125",
+          "125",
+          "125"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 86,
+        "subject": "Algebra",
+        "level": "Level 1",
+        "gold": "700",
+        "answers": [
+          "700",
+          "700",
+          "700",
+          "700",
+          "700",
+          "700",
+          "700",
+          "700"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 87,
+        "subject": "Number Theory",
+        "level": "Level 1",
+        "gold": "1",
+        "answers": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 88,
+        "subject": "Algebra",
+        "level": "Level 1",
+        "gold": "132",
+        "answers": [
+          "132",
+          "132",
+          "132",
+          "132",
+          "132",
+          "132",
+          "132",
+          "132"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 89,
+        "subject": "Intermediate Algebra",
+        "level": "Level 2",
+        "gold": "27",
+        "answers": [
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 90,
+        "subject": "Precalculus",
+        "level": "Level 2",
+        "gold": "-\\frac{\\pi}{6}",
+        "answers": [
+          "\\frac{\\pi}{6}",
+          "-\\frac{\\pi}{6}",
+          "-\\frac{\\pi}{6}",
+          "-\\frac{\\pi}{6}",
+          "-\\frac{\\pi}{6}",
+          "-\\frac{\\pi}{6}",
+          "-\\frac{\\pi}{6}",
+          "-\\frac{\\pi}{6}"
+        ],
+        "correct": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 91,
+        "subject": "Number Theory",
+        "level": "Level 3",
+        "gold": "16",
+        "answers": [
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 92,
+        "subject": "Prealgebra",
+        "level": "Level 2",
+        "gold": "4",
+        "answers": [
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 93,
+        "subject": "Prealgebra",
+        "level": "Level 2",
+        "gold": "6",
+        "answers": [
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 94,
+        "subject": "Intermediate Algebra",
+        "level": "Level 3",
+        "gold": "6",
+        "answers": [
+          null,
+          "2",
+          "8",
+          null,
+          null,
+          "16",
+          null,
+          "6"
+        ],
+        "correct": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "valid": [
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 95,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "\\frac{121}{243}",
+        "answers": [
+          "\\frac{121}{243}",
+          "\\frac{121}{243}",
+          "\\frac{121}{243}",
+          "\\frac{121}{243}",
+          "\\frac{121}{243}",
+          "\\frac{121}{243}",
+          "\\frac{121}{243}",
+          "\\frac{121}{243}"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 96,
+        "subject": "Prealgebra",
+        "level": "Level 3",
+        "gold": "12",
+        "answers": [
+          "24",
+          "12\\sqrt{2}",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12"
+        ],
+        "correct": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 97,
+        "subject": "Prealgebra",
+        "level": "Level 3",
+        "gold": "3",
+        "answers": [
+          "3",
+          "3",
+          "2",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "correct": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 98,
+        "subject": "Algebra",
+        "level": "Level 2",
+        "gold": "(5,2)",
+        "answers": [
+          "(5.0, 2.0)",
+          "(5.0, 2.0)",
+          "(5.0, 2.0)",
+          "(5.0, 2.0)",
+          "(5.0, 2.0)",
+          "(5.0, 2.0)",
+          "(5.0, 2.0)",
+          "(5.0, 2.0)"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 99,
+        "subject": "Prealgebra",
+        "level": "Level 2",
+        "gold": "-2",
+        "answers": [
+          "-2",
+          "-2",
+          "-2",
+          "-2",
+          "-2",
+          "-2",
+          "-2",
+          "-2"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      }
+    ],
+    "S_only": [
+      {
+        "idx": 0,
+        "subject": "Number Theory",
+        "level": "Level 2",
+        "gold": "5",
+        "answers": [
+          "5",
+          "5",
+          "5",
+          "5",
+          "5",
+          "5",
+          "5",
+          "5"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 1,
+        "subject": "Counting & Probability",
+        "level": "Level 3",
+        "gold": "20",
+        "answers": [
+          "0",
+          "20",
+          "20",
+          null,
+          "20",
+          "20",
+          "20",
+          "20"
+        ],
+        "correct": [
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 2,
+        "subject": "Counting & Probability",
+        "level": "Level 3",
+        "gold": "6300",
+        "answers": [
+          "6300",
+          "5103",
+          "6300",
+          "6300",
+          "6300",
+          "6300",
+          "6300",
+          "6300"
+        ],
+        "correct": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 3,
+        "subject": "Intermediate Algebra",
+        "level": "Level 2",
+        "gold": "2",
+        "answers": [
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 4,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "-3",
+        "answers": [
+          "-3",
+          "-3",
+          "-3",
+          "-3",
+          "-3",
+          "-3",
+          "-3",
+          "-3"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 5,
+        "subject": "Counting & Probability",
+        "level": "Level 2",
+        "gold": "60",
+        "answers": [
+          "60",
+          "60",
+          "60",
+          "60",
+          "60",
+          "60",
+          "60",
+          "60"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 6,
+        "subject": "Precalculus",
+        "level": "Level 3",
+        "gold": "49",
+        "answers": [
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49",
+          "49"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 7,
+        "subject": "Algebra",
+        "level": "Level 2",
+        "gold": "14",
+        "answers": [
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14",
+          "14"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 8,
+        "subject": "Geometry",
+        "level": "Level 3",
+        "gold": "10^\\circ",
+        "answers": [
+          "110^\\circ",
+          "160",
+          "100",
+          "100",
+          "100^\\circ",
+          "120^\\circ",
+          "160^\\circ",
+          "120^\\circ"
+        ],
+        "correct": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 3
+      },
+      {
+        "idx": 9,
+        "subject": "Number Theory",
+        "level": "Level 3",
+        "gold": "1242_6",
+        "answers": [
+          "1242_6",
+          "1242",
+          "1242_6",
+          "1242_6",
+          "1242_6",
+          "1242_6",
+          "1242_6",
+          "1242_6"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 10,
+        "subject": "Number Theory",
+        "level": "Level 3",
+        "gold": "6",
+        "answers": [
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 11,
+        "subject": "Intermediate Algebra",
+        "level": "Level 3",
+        "gold": "52",
+        "answers": [
+          "20",
+          "12",
+          "8",
+          "52",
+          "52",
+          "52",
+          "52",
+          "52"
+        ],
+        "correct": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 12,
+        "subject": "Prealgebra",
+        "level": "Level 3",
+        "gold": "2",
+        "answers": [
+          "3",
+          "8",
+          "1",
+          "2",
+          "2",
+          "5",
+          "2",
+          "2"
+        ],
+        "correct": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 13,
+        "subject": "Number Theory",
+        "level": "Level 2",
+        "gold": "169",
+        "answers": [
+          "169",
+          "169",
+          "169",
+          "169",
+          "169",
+          "169",
+          "169",
+          "169"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 14,
+        "subject": "Intermediate Algebra",
+        "level": "Level 3",
+        "gold": "6",
+        "answers": [
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 15,
+        "subject": "Precalculus",
+        "level": "Level 1",
+        "gold": "255",
+        "answers": [
+          "255",
+          "255",
+          "255",
+          "255",
+          "255",
+          "255",
+          "255",
+          "255"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 16,
+        "subject": "Intermediate Algebra",
+        "level": "Level 2",
+        "gold": "50",
+        "answers": [
+          "50",
+          "50",
+          "50",
+          "-49",
+          "50",
+          "50",
+          "50",
+          "50"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 17,
+        "subject": "Counting & Probability",
+        "level": "Level 3",
+        "gold": "\\frac{4}{9}",
+        "answers": [
+          "\\frac{5}{9}",
+          "\\frac{1}{3}",
+          "\\frac{2}{3}",
+          "\\frac{5}{9}",
+          "\\frac{5}{11}",
+          "\\frac{2}{9}",
+          "\\frac{8}{9}",
+          "\\frac{7}{9}"
+        ],
+        "correct": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 2
+      },
+      {
+        "idx": 18,
+        "subject": "Counting & Probability",
+        "level": "Level 3",
+        "gold": "\\frac{1}{3}",
+        "answers": [
+          "\\frac{1}{4}",
+          "\\frac{1}{3}",
+          "\\frac{1}{4}",
+          "\\frac{1}{3}",
+          "\\frac{1}{4}",
+          "\\frac{1}{3}",
+          "\\frac{1}{3}",
+          "0"
+        ],
+        "correct": [
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          true,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 3
+      },
+      {
+        "idx": 19,
+        "subject": "Prealgebra",
+        "level": "Level 3",
+        "gold": "8\\%",
+        "answers": [
+          "8\\%",
+          "8\\%",
+          "8",
+          "8",
+          "8",
+          "8\\%",
+          "8\\%",
+          "8\\%"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 20,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "2",
+        "answers": [
+          "2",
+          "2.0",
+          "2.0",
+          "2",
+          "2",
+          "2.0",
+          "2",
+          "2.0"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 21,
+        "subject": "Intermediate Algebra",
+        "level": "Level 3",
+        "gold": "049",
+        "answers": [
+          "049",
+          "049",
+          "049",
+          "049",
+          "049",
+          "049",
+          "049",
+          "049"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 22,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "3x^3-5x^2+8x-35",
+        "answers": [
+          "3x^3 - 5x^2 + 8x - 35",
+          "3x^3 - 5x^2 + 8x - 35",
+          "3x^3 - 5x^2 + 8x - 35",
+          "3x^3 - 5x^2 + 8x - 35",
+          "3x^3 - 5x^2 + 8x - 35",
+          "3x^3 - 5x^2 + 8x - 35",
+          "3x^3 - 5x^2 + 8x - 35",
+          "3x^3 - 5x^2 + 8x - 35"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 23,
+        "subject": "Algebra",
+        "level": "Level 1",
+        "gold": "34",
+        "answers": [
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34",
+          "34"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 24,
+        "subject": "Precalculus",
+        "level": "Level 1",
+        "gold": "0",
+        "answers": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 25,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "13",
+        "answers": [
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13",
+          "13"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 26,
+        "subject": "Prealgebra",
+        "level": "Level 2",
+        "gold": "8",
+        "answers": [
+          "8",
+          "8",
+          "8",
+          "8",
+          "8",
+          "8",
+          "8",
+          "8"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 27,
+        "subject": "Precalculus",
+        "level": "Level 1",
+        "gold": "\\frac{\\pi}{4}",
+        "answers": [
+          "\\frac{\\pi}{4}",
+          "\\frac{\\pi}{4}",
+          "\\frac{\\pi}{4}",
+          "\\frac{\\pi}{4}",
+          "\\frac{\\pi}{4}",
+          "\\frac{\\pi}{4}",
+          "\\frac{\\pi}{4}",
+          "\\frac{\\pi}{4}"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 28,
+        "subject": "Algebra",
+        "level": "Level 2",
+        "gold": "-7",
+        "answers": [
+          null,
+          "11",
+          null,
+          null,
+          "-48",
+          "18",
+          "\\frac{19}{3}",
+          null
+        ],
+        "correct": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "valid": [
+          false,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 29,
+        "subject": "Prealgebra",
+        "level": "Level 1",
+        "gold": "91",
+        "answers": [
+          "91.0",
+          "91.0",
+          "91.0",
+          "91.0",
+          "91.0",
+          "91.0",
+          "91.0",
+          "91.0"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 30,
+        "subject": "Number Theory",
+        "level": "Level 2",
+        "gold": "\\dfrac{2469}{20,\\!000}",
+        "answers": [
+          "\\frac{2469}{20000}",
+          "\\frac{2469}{20000}",
+          "\\frac{2469}{20000}",
+          "\\frac{2469}{20000}",
+          "\\frac{2469}{20000}",
+          "\\frac{729}{2000}",
+          "\\frac{723}{2000}",
+          "\\frac{2469}{20000}"
+        ],
+        "correct": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 6
+      },
+      {
+        "idx": 31,
+        "subject": "Prealgebra",
+        "level": "Level 2",
+        "gold": "\\$50",
+        "answers": [
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 32,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "\\frac{73}{99}",
+        "answers": [
+          "\\frac{73}{99}",
+          "\\frac{73}{99}",
+          "\\frac{73}{99}",
+          "\\frac{73}{99}",
+          "\\frac{73}{99}",
+          "\\frac{73}{99}",
+          "\\frac{73}{99}",
+          "\\frac{73}{99}"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 33,
+        "subject": "Precalculus",
+        "level": "Level 2",
+        "gold": "2 \\pi",
+        "answers": [
+          "2\\pi",
+          "2\\pi",
+          "2\\pi",
+          "2\\pi",
+          "2\\pi",
+          "2\\pi",
+          "2\\pi",
+          "2\\pi"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 34,
+        "subject": "Geometry",
+        "level": "Level 2",
+        "gold": "7.8",
+        "answers": [
+          "21.7",
+          "13.0",
+          "7.8",
+          "7.8",
+          "21.7",
+          "12",
+          "7.8",
+          "7.8"
+        ],
+        "correct": [
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 2
+      },
+      {
+        "idx": 35,
+        "subject": "Algebra",
+        "level": "Level 2",
+        "gold": "-8",
+        "answers": [
+          "-8",
+          "-8",
+          "-8",
+          "-8",
+          "-8",
+          "-8",
+          "-8",
+          "-8"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 36,
+        "subject": "Prealgebra",
+        "level": "Level 1",
+        "gold": "15",
+        "answers": [
+          "0",
+          "15",
+          "15",
+          "15",
+          "15",
+          "15",
+          "15",
+          "15"
+        ],
+        "correct": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 37,
+        "subject": "Counting & Probability",
+        "level": "Level 3",
+        "gold": "1",
+        "answers": [
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "correct": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 38,
+        "subject": "Prealgebra",
+        "level": "Level 3",
+        "gold": "0",
+        "answers": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 39,
+        "subject": "Geometry",
+        "level": "Level 2",
+        "gold": "\\frac{1}{9}",
+        "answers": [
+          "1",
+          "\\frac{1}{9}",
+          null,
+          "\\frac{1}{9}",
+          "\\frac{1}{5}",
+          "\\frac{1}{4}",
+          "\\frac{1}{9}",
+          "\\frac{1}{4}"
+        ],
+        "correct": [
+          false,
+          true,
+          false,
+          true,
+          false,
+          false,
+          true,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 2
+      },
+      {
+        "idx": 40,
+        "subject": "Number Theory",
+        "level": "Level 2",
+        "gold": "289",
+        "answers": [
+          "289",
+          "289",
+          "289",
+          "289",
+          "289",
+          "289",
+          "289",
+          "289"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 41,
+        "subject": "Prealgebra",
+        "level": "Level 3",
+        "gold": "30",
+        "answers": [
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "30"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 42,
+        "subject": "Prealgebra",
+        "level": "Level 1",
+        "gold": "9",
+        "answers": [
+          "9",
+          "19",
+          "9",
+          "9",
+          "9",
+          "19",
+          "3",
+          "19"
+        ],
+        "correct": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 3
+      },
+      {
+        "idx": 43,
+        "subject": "Geometry",
+        "level": "Level 3",
+        "gold": "\\frac{27}{4}",
+        "answers": [
+          "\\frac{35}{8}",
+          null,
+          "\\frac{25}{4}",
+          "\\frac{25}{4}",
+          "\\frac{25}{2}",
+          "10",
+          "\\frac{25}{4}",
+          "\\frac{3}{2}"
+        ],
+        "correct": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "valid": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 3
+      },
+      {
+        "idx": 44,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "0",
+        "answers": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-0.5"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 45,
+        "subject": "Algebra",
+        "level": "Level 2",
+        "gold": "-\\frac{1}{7}",
+        "answers": [
+          "-\\frac{1}{7}",
+          "-\\frac{1}{7}",
+          "-\\frac{1}{7}",
+          "-\\frac{1}{7}",
+          "-\\frac{1}{7}",
+          "-\\frac{1}{7}",
+          "-\\frac{1}{7}",
+          "-\\frac{1}{7}"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 46,
+        "subject": "Prealgebra",
+        "level": "Level 2",
+        "gold": "4",
+        "answers": [
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "3",
+          "4",
+          "4"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 47,
+        "subject": "Prealgebra",
+        "level": "Level 2",
+        "gold": "700",
+        "answers": [
+          "\\frac{1}{1024}",
+          "700",
+          "700",
+          "700",
+          "700",
+          "700",
+          "700",
+          "10"
+        ],
+        "correct": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 48,
+        "subject": "Precalculus",
+        "level": "Level 3",
+        "gold": "3",
+        "answers": [
+          "\\sqrt{10}",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "\\sqrt{10}"
+        ],
+        "correct": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 2
+      },
+      {
+        "idx": 49,
+        "subject": "Number Theory",
+        "level": "Level 3",
+        "gold": "522",
+        "answers": [
+          "522",
+          "522",
+          "522",
+          "516",
+          "540",
+          "522",
+          "522",
+          "522"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 50,
+        "subject": "Intermediate Algebra",
+        "level": "Level 3",
+        "gold": "4 \\sqrt{15}",
+        "answers": [
+          "4\\sqrt{15}",
+          null,
+          "4\\sqrt{15}",
+          "4\\sqrt{15}",
+          "16",
+          "4\\sqrt{15}",
+          "4\\sqrt{15}",
+          "4\\sqrt{15}"
+        ],
+        "correct": [
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 51,
+        "subject": "Counting & Probability",
+        "level": "Level 2",
+        "gold": "56",
+        "answers": [
+          "56",
+          "56",
+          "56",
+          "35",
+          "56",
+          "56",
+          "56",
+          "56"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 52,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "4",
+        "answers": [
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 53,
+        "subject": "Algebra",
+        "level": "Level 1",
+        "gold": "3",
+        "answers": [
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 54,
+        "subject": "Algebra",
+        "level": "Level 2",
+        "gold": "29",
+        "answers": [
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29",
+          "29"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 55,
+        "subject": "Prealgebra",
+        "level": "Level 2",
+        "gold": "84\\%",
+        "answers": [
+          "84",
+          "84",
+          "84",
+          "84\\%",
+          "84",
+          "84\\%",
+          "84\\%",
+          "84"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 56,
+        "subject": "Intermediate Algebra",
+        "level": "Level 2",
+        "gold": "69",
+        "answers": [
+          null,
+          "69",
+          "69",
+          "69",
+          "69",
+          "69",
+          "69",
+          null
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "valid": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 57,
+        "subject": "Geometry",
+        "level": "Level 2",
+        "gold": "15",
+        "answers": [
+          "30",
+          "30",
+          "30",
+          "30",
+          "30",
+          "60",
+          "30",
+          "30"
+        ],
+        "correct": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 7
+      },
+      {
+        "idx": 58,
+        "subject": "Counting & Probability",
+        "level": "Level 3",
+        "gold": "210",
+        "answers": [
+          "210",
+          "190",
+          "210",
+          "210",
+          "210",
+          "210",
+          "210",
+          "190"
+        ],
+        "correct": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 2
+      },
+      {
+        "idx": 59,
+        "subject": "Precalculus",
+        "level": "Level 2",
+        "gold": "\\frac{7 \\sqrt{19}}{19}",
+        "answers": [
+          "\\frac{7\\sqrt{19}}{19}",
+          "\\frac{7\\sqrt{19}}{19}",
+          "\\frac{7\\sqrt{19}}{19}",
+          "\\frac{7}{\\sqrt{19}}",
+          "\\frac{6}{\\sqrt{19}}",
+          "\\frac{7\\sqrt{19}}{19}",
+          "\\frac{7}{\\sqrt{19}}",
+          "\\frac{7\\sqrt{19}}{19}"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 60,
+        "subject": "Intermediate Algebra",
+        "level": "Level 2",
+        "gold": "\\text{(P)}",
+        "answers": [
+          "P",
+          "P",
+          "P",
+          "P",
+          "P",
+          "P",
+          "P",
+          "P"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 61,
+        "subject": "Algebra",
+        "level": "Level 2",
+        "gold": "715",
+        "answers": [
+          "715",
+          "715",
+          "715",
+          "715",
+          "715",
+          "715",
+          "715",
+          "715"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 62,
+        "subject": "Algebra",
+        "level": "Level 1",
+        "gold": "20\\text{ miles}",
+        "answers": [
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 63,
+        "subject": "Geometry",
+        "level": "Level 2",
+        "gold": "117",
+        "answers": [
+          "54",
+          "27",
+          "54",
+          "117",
+          "117",
+          "27",
+          "144",
+          "117"
+        ],
+        "correct": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 2
+      },
+      {
+        "idx": 64,
+        "subject": "Number Theory",
+        "level": "Level 2",
+        "gold": "7",
+        "answers": [
+          "7",
+          "7",
+          "7",
+          "7",
+          "7",
+          "5",
+          "7",
+          "3"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 65,
+        "subject": "Algebra",
+        "level": "Level 2",
+        "gold": "-2",
+        "answers": [
+          "-2",
+          "-2",
+          "-2",
+          "-2",
+          "-2",
+          "-2",
+          "-2",
+          "-2"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 66,
+        "subject": "Intermediate Algebra",
+        "level": "Level 2",
+        "gold": "0,1",
+        "answers": [
+          "0, 1",
+          "0, 1",
+          "0, 1",
+          "0, 1",
+          "0, 1",
+          "0, 1",
+          "0, 1",
+          "0, 1"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 67,
+        "subject": "Precalculus",
+        "level": "Level 1",
+        "gold": "\\frac{\\sqrt{6} - \\sqrt{2}}{4}",
+        "answers": [
+          "\\frac{\\sqrt{6} - \\sqrt{2}}{4}",
+          "\\frac{\\sqrt{6} - \\sqrt{2}}{4}",
+          "\\frac{\\sqrt{6} - \\sqrt{2}}{4}",
+          "\\frac{\\sqrt{6} - \\sqrt{2}}{4}",
+          "\\frac{\\sqrt{6} - \\sqrt{2}}{4}",
+          "\\frac{\\sqrt{6} - \\sqrt{2}}{4}",
+          "\\frac{\\sqrt{6} - \\sqrt{2}}{4}",
+          "\\frac{\\sqrt{6} - \\sqrt{2}}{4}"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 68,
+        "subject": "Intermediate Algebra",
+        "level": "Level 3",
+        "gold": "(-5,-2] \\cup (-1,3]",
+        "answers": [
+          null,
+          null,
+          null,
+          "[-5, -2) \\cup (-1, 3]",
+          null,
+          null,
+          "(-5, -2] \\cup (-1, 3]",
+          "(-5, -2] \\cup (-1, 3]"
+        ],
+        "correct": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true
+        ],
+        "valid": [
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 69,
+        "subject": "Geometry",
+        "level": "Level 2",
+        "gold": "14\\pi",
+        "answers": [
+          "14\\pi",
+          "14\\pi",
+          "14\\pi",
+          "14\\pi",
+          "14\\pi",
+          "14\\pi",
+          "14\\pi",
+          "45"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 70,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "-29x^5(7x^6-2)",
+        "answers": [
+          "29x^5(2 - 7x^6)",
+          "29x^5(2 - 7x^6)",
+          "29x^5(2 - 7x^6)",
+          "29x^5(2 - 7x^6)",
+          "-29x^5(7x^6 - 2)",
+          "29x^5(2 - 7x^6)",
+          "29x^5(2 - 7x^6)",
+          "-29x^5(7x^6 - 2)"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 71,
+        "subject": "Intermediate Algebra",
+        "level": "Level 2",
+        "gold": "[-6,\\infty)",
+        "answers": [
+          "\\frac{1}{4}",
+          "[-6, \\infty)",
+          "[-6, \\infty)",
+          "[-6, \\infty)",
+          "[-6, \\infty)",
+          "[-6, \\infty)",
+          "[-6, \\infty)",
+          "[-6, \\infty)"
+        ],
+        "correct": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 72,
+        "subject": "Intermediate Algebra",
+        "level": "Level 2",
+        "gold": "\\text{even}",
+        "answers": [
+          "\\text{even}",
+          "\\text{even}",
+          "\\text{neither}",
+          "\\text{even}",
+          "\\text{even}",
+          "\\text{even}",
+          "\\text{even}",
+          "\\text{even}"
+        ],
+        "correct": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 73,
+        "subject": "Intermediate Algebra",
+        "level": "Level 3",
+        "gold": "791",
+        "answers": [
+          null,
+          null,
+          "793",
+          null,
+          "993",
+          null,
+          null,
+          "1002"
+        ],
+        "correct": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "valid": [
+          false,
+          false,
+          true,
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 74,
+        "subject": "Intermediate Algebra",
+        "level": "Level 2",
+        "gold": "1",
+        "answers": [
+          "8",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "correct": [
+          false,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 75,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "(2,-3)",
+        "answers": [
+          "(2, -3)",
+          "(2, -3)",
+          "(2, -3)",
+          "(2, -3)",
+          "(2, -3)",
+          "(2, -3)",
+          "(2, -3)",
+          "(2, -3)"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 76,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "70",
+        "answers": [
+          "70",
+          "70",
+          "70",
+          "70",
+          "70",
+          "70",
+          "90",
+          "70"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 77,
+        "subject": "Intermediate Algebra",
+        "level": "Level 3",
+        "gold": "4 \\sqrt{5}",
+        "answers": [
+          "4\\sqrt{5}",
+          "4\\sqrt{5}",
+          "4\\sqrt{5}",
+          "4\\sqrt{5}",
+          "4\\sqrt{5}",
+          "4\\sqrt{5}",
+          "4\\sqrt{5}",
+          "4\\sqrt{5}"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 78,
+        "subject": "Algebra",
+        "level": "Level 1",
+        "gold": "9025",
+        "answers": [
+          "9025",
+          "9025",
+          "9025",
+          "9025",
+          "9025",
+          "9025",
+          "9025",
+          "9025"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 79,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "343",
+        "answers": [
+          "343",
+          "342",
+          "343",
+          "343",
+          "344",
+          "343",
+          "343",
+          "343"
+        ],
+        "correct": [
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 80,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "5",
+        "answers": [
+          "5",
+          "5",
+          "5",
+          "5",
+          "5",
+          "5",
+          "5",
+          "5"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 81,
+        "subject": "Precalculus",
+        "level": "Level 1",
+        "gold": "2 \\pi",
+        "answers": [
+          "2\\pi",
+          "2\\pi",
+          "2\\pi",
+          "2\\pi",
+          "2\\pi",
+          "2\\pi",
+          "2\\pi",
+          "2\\pi"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 82,
+        "subject": "Precalculus",
+        "level": "Level 2",
+        "gold": "(4 \\sqrt{2}, 4 \\sqrt{2}, \\sqrt{3})",
+        "answers": [
+          "(5.656854249492381, 5.65685424949238, 1.7320508075688772)",
+          "\\left( 4\\sqrt{2}, 4\\sqrt{2}, \\sqrt{3} \\right)",
+          "(5.656854249492381, 5.65685424949238, 1.7320508075688772)",
+          "\\left( 4\\sqrt{2}, 4\\sqrt{2}, \\sqrt{3} \\right)",
+          "\\left(4\\sqrt{2}, 4\\sqrt{2}, \\sqrt{3}\\right)",
+          "(4\\sqrt{2}, 4\\sqrt{2}, \\sqrt{3})",
+          "\\left( 4\\sqrt{2}, 4\\sqrt{2}, \\sqrt{3} \\right)",
+          ""
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 83,
+        "subject": "Geometry",
+        "level": "Level 2",
+        "gold": "50^\\circ",
+        "answers": [
+          "50",
+          "75",
+          "55",
+          "55",
+          "55",
+          "75",
+          null,
+          "50"
+        ],
+        "correct": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "wrong_cluster": 3
+      },
+      {
+        "idx": 84,
+        "subject": "Geometry",
+        "level": "Level 2",
+        "gold": "9",
+        "answers": [
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          null
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 85,
+        "subject": "Number Theory",
+        "level": "Level 2",
+        "gold": "125",
+        "answers": [
+          "125",
+          "125",
+          "125",
+          "125",
+          "000",
+          "125",
+          "375",
+          "125"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 1
+      },
+      {
+        "idx": 86,
+        "subject": "Algebra",
+        "level": "Level 1",
+        "gold": "700",
+        "answers": [
+          "700",
+          "700",
+          "700",
+          "700",
+          "700",
+          "700",
+          "700",
+          "700"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 87,
+        "subject": "Number Theory",
+        "level": "Level 1",
+        "gold": "1",
+        "answers": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 88,
+        "subject": "Algebra",
+        "level": "Level 1",
+        "gold": "132",
+        "answers": [
+          "132",
+          "132",
+          "132",
+          "132",
+          "132",
+          "132",
+          "132",
+          "132"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 89,
+        "subject": "Intermediate Algebra",
+        "level": "Level 2",
+        "gold": "27",
+        "answers": [
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27",
+          "27"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 90,
+        "subject": "Precalculus",
+        "level": "Level 2",
+        "gold": "-\\frac{\\pi}{6}",
+        "answers": [
+          "-\\frac{\\pi}{6}",
+          "-\\frac{\\pi}{6}",
+          "-\\frac{\\pi}{6}",
+          "-\\frac{\\pi}{6}",
+          "-\\frac{\\pi}{6}",
+          "-\\frac{\\pi}{6}",
+          "-\\frac{\\pi}{6}",
+          "-\\frac{\\pi}{6}"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 91,
+        "subject": "Number Theory",
+        "level": "Level 3",
+        "gold": "16",
+        "answers": [
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16",
+          "16"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 92,
+        "subject": "Prealgebra",
+        "level": "Level 2",
+        "gold": "4",
+        "answers": [
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 93,
+        "subject": "Prealgebra",
+        "level": "Level 2",
+        "gold": "6",
+        "answers": [
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 94,
+        "subject": "Intermediate Algebra",
+        "level": "Level 3",
+        "gold": "6",
+        "answers": [
+          "8",
+          "7",
+          null,
+          "4",
+          null,
+          "4",
+          null,
+          null
+        ],
+        "correct": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          false
+        ],
+        "wrong_cluster": 2
+      },
+      {
+        "idx": 95,
+        "subject": "Algebra",
+        "level": "Level 3",
+        "gold": "\\frac{121}{243}",
+        "answers": [
+          "\\frac{121}{243}",
+          "\\frac{121}{243}",
+          "\\frac{121}{243}",
+          "\\frac{121}{243}",
+          "\\frac{121}{243}",
+          "\\frac{121}{243}",
+          "\\frac{121}{243}",
+          "\\frac{121}{243}"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 96,
+        "subject": "Prealgebra",
+        "level": "Level 3",
+        "gold": "12",
+        "answers": [
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12",
+          "12"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 97,
+        "subject": "Prealgebra",
+        "level": "Level 3",
+        "gold": "3",
+        "answers": [
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 98,
+        "subject": "Algebra",
+        "level": "Level 2",
+        "gold": "(5,2)",
+        "answers": [
+          "(5.0, 2.0)",
+          "(5.0, 2.0)",
+          "(5.0, 2.0)",
+          "(5.0, 2.0)",
+          "(5.0, 2.0)",
+          "(5, 2)",
+          "(5.0, 2.0)",
+          "(5.0, 2.0)"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      },
+      {
+        "idx": 99,
+        "subject": "Prealgebra",
+        "level": "Level 2",
+        "gold": "-2",
+        "answers": [
+          "-2",
+          "-2",
+          "-2",
+          "-2",
+          "-2",
+          "-2.0",
+          "-2",
+          "-2"
+        ],
+        "correct": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "wrong_cluster": 0
+      }
+    ]
+  }
+}

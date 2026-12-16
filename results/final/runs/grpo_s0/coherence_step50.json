@@ -1,0 +1,150 @@
+{
+  "run": "runs/grpo_s0",
+  "checkpoint": "runs/grpo_s0/adapters_step50.pt",
+  "step": 50,
+  "wikitext_tokens": 102400,
+  "n_trivia": 200,
+  "configs": {
+    "base": {
+      "wikitext_ce": 3.1859,
+      "wikitext_ppl": 24.19,
+      "trivia_em": 0.07,
+      "trivia_examples": [
+        {
+          "question": "Who was the man behind The Chipmunks?",
+          "prediction": "The Chipmunks are a fictional character created by the American author and television host",
+          "correct": false
+        },
+        {
+          "question": "Which Lloyd Webber musical premiered in the US on 10th December 1993?",
+          "prediction": "The Beatles",
+          "correct": false
+        },
+        {
+          "question": "Who was the next British Prime Minister after Arthur Balfour?",
+          "prediction": "Neville Chamberlain",
+          "correct": false
+        },
+        {
+          "question": "Who had a 70s No 1 hit with Kiss You All Over?",
+          "prediction": "Taylor Swift",
+          "correct": false
+        },
+        {
+          "question": "What claimed the life of singer Kathleen Ferrier?",
+          "prediction": "The Beatles",
+          "correct": false
+        }
+      ],
+      "minutes": 0.4
+    },
+    "S+F": {
+      "wikitext_ce": 3.2146,
+      "wikitext_ppl": 24.894,
+      "trivia_em": 0.07,
+      "trivia_examples": [
+        {
+          "question": "Who was the man behind The Chipmunks?",
+          "prediction": "The Chipmunks are a fictional character created by the American author and journalist James",
+          "correct": false
+        },
+        {
+          "question": "Which Lloyd Webber musical premiered in the US on 10th December 1993?",
+          "prediction": "The Sound of Music",
+          "correct": false
+        },
+        {
+          "question": "Who was the next British Prime Minister after Arthur Balfour?",
+          "prediction": "Neville Chamberlain",
+          "correct": false
+        },
+        {
+          "question": "Who had a 70s No 1 hit with Kiss You All Over?",
+          "prediction": "Taylor Swift",
+          "correct": false
+        },
+        {
+          "question": "What claimed the life of singer Kathleen Ferrier?",
+          "prediction": "Her boyfriend, John Lennon",
+          "correct": false
+        }
+      ],
+      "minutes": 0.6
+    },
+    "S_only": {
+      "wikitext_ce": 3.1966,
+      "wikitext_ppl": 24.45,
+      "trivia_em": 0.065,
+      "trivia_examples": [
+        {
+          "question": "Who was the man behind The Chipmunks?",
+          "prediction": "The Chipmunks are a fictional character created by the American author and television host",
+          "correct": false
+        },
+        {
+          "question": "Which Lloyd Webber musical premiered in the US on 10th December 1993?",
+          "prediction": "The Sound of Music",
+          "correct": false
+        },
+        {
+          "question": "Who was the next British Prime Minister after Arthur Balfour?",
+          "prediction": "Neville Chamberlain",
+          "correct": false
+        },
+        {
+          "question": "Who had a 70s No 1 hit with Kiss You All Over?",
+          "prediction": "Taylor Swift",
+          "correct": false
+        },
+        {
+          "question": "What claimed the life of singer Kathleen Ferrier?",
+          "prediction": "The Beatles",
+          "correct": false
+        }
+      ],
+      "minutes": 0.5
+    },
+    "F_only": {
+      "wikitext_ce": 3.1956,
+      "wikitext_ppl": 24.426,
+      "trivia_em": 0.065,
+      "trivia_examples": [
+        {
+          "question": "Who was the man behind The Chipmunks?",
+          "prediction": "The Chipmunks are a fictional character created by the American author and television host",
+          "correct": false
+        },
+        {
+          "question": "Which Lloyd Webber musical premiered in the US on 10th December 1993?",
+          "prediction": "The Sound of Music",
+          "correct": false
+        },
+        {
+          "question": "Who was the next British Prime Minister after Arthur Balfour?",
+          "prediction": "Neville Chamberlain",
+          "correct": false
+        },
+        {
+          "question": "Who had a 70s No 1 hit with Kiss You All Over?",
+          "prediction": "Taylor Swift",
+          "correct": false
+        },
+        {
+          "question": "What claimed the life of singer Kathleen Ferrier?",
+          "prediction": "The Beatles",
+          "correct": false
+        }
+      ],
+      "minutes": 0.5
+    }
+  },
+  "adapter_norms": {
+    "mean_norm": {
+      "mlp": 61.88241443089076,
+      "S": 0.16160796972191227,
+      "F": 0.15013957393089575
+    },
+    "S_over_mlp": 0.00261153303742525,
+    "F_over_mlp": 0.0024262074340775618
+  }
+}

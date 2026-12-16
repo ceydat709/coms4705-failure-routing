@@ -1,0 +1,32 @@
+{
+  "run": "runs/nsr_s0",
+  "checkpoint": "runs/nsr_s0/adapters_step50.pt",
+  "F_checkpoint": "runs/nsr_s0/adapters_step50.pt",
+  "step": 50,
+  "split": "dev",
+  "n_problems": 100,
+  "n_samples": 8,
+  "configs": {
+    "S+F": {
+      "scales": [
+        1.0,
+        1.0
+      ],
+      "pass@k": {
+        "1": 0.015,
+        "2": 0.03,
+        "4": 0.06,
+        "8": 0.12
+      },
+      "confident_error_rate": {
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+      },
+      "format_validity": 0.025,
+      "minutes": 26.7
+    }
+  }
+}
